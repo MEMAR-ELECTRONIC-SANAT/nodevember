@@ -1,11 +1,112 @@
-# Nodevember
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/Altium-Library/main/Images/GitHub-Assets/MES-Divider.svg" alt="MES Divider">
+</p>
 
-My entries for [Nodevember](https://nodevember.com), the November challenge for node-based art. One prompt a day.
+<div dir="rtl" align="right">
 
-Every piece is procedural, built with Blender 5.2 (5.3 from Day 17) Geometry Nodes and shader nodes, with no image textures and no
-hand modelling. Days 1–8 come with the `.blend` file and the Python build script that generates it, so you can read
-exactly how it is made and build it again yourself. From Day 9 on, a day folder holds a node-by-node tutorial and the
-finished renders.
+# مجموعه آثار Nodevember 2026
+### هنر رویه‌ای با Geometry Nodes در Blender
+
+این مخزن مجموعه‌ای از آثار روزانه چالش **[Nodevember](https://nodevember.com)** است؛ رویدادی برای خلق آثار هنری با سیستم‌های مبتنی بر Node که در آن برای هر روز ماه نوامبر یک موضوع (Prompt) ارائه می‌شود.
+
+آثار این مجموعه به‌صورت رویه‌ای (Procedural) و با استفاده از **Blender Geometry Nodes** و Shader Nodes ساخته شده‌اند. در ساخت آن‌ها از Image Texture و مدل‌سازی دستی استفاده نشده است؛ هندسه، متریال و حرکت با شبکه‌های نودی تولید می‌شوند.
+
+## محتوای مخزن
+
+هر روز شامل یک ایده و اثر سه‌بعدی مستقل است. در نسخه فعلی، آثار روزهای ۱ تا ۲۷ سال ۲۰۲۶ در فهرست پایین‌تر معرفی شده‌اند. برای هر روز، بسته به نوع اثر، فایل پروژه، ویدئوی خروجی، تصاویر ثابت و آموزش ساخت در دسترس است.
+
+- **روزهای ۱ تا ۸:** فایل پروژه Blender با پسوند `.blend` و اسکریپت Python با نام `build.py` برای بازسازی صحنه ارائه شده است.
+- **از روز ۹ به بعد:** پوشه هر روز شامل آموزش مرحله‌به‌مرحله ساخت Node Tree و رندرهای نهایی است. در برخی روزها ویدئوهای تنظیمات یا نسخه‌های رندر متفاوت نیز وجود دارد.
+
+## راهنمای مشاهده و استفاده از انیمیشن‌ها
+
+این مخزن یک کتابخانه انیمیشن آماده برای افزودن مستقیم به وب‌سایت یا نرم‌افزار نیست؛ آثار آن پروژه‌های سه‌بعدی Blender و خروجی‌های ویدئویی هستند. بسته به نیاز، می‌توانید از آن‌ها به سه روش استفاده کنید:
+
+### ۱. مشاهده و استفاده از ویدئوی آماده
+
+1. از جدول سال ۲۰۲۶، روز یا موضوع موردنظر را پیدا کنید.
+2. روی پیوند **loop** یا **video** کلیک کنید تا فایل MP4 همان اثر باز شود.
+3. برای نمایش در وب‌سایت، ارائه، شبکه‌های اجتماعی یا تدوین ویدئو، فایل MP4 را دانلود و در نرم‌افزار مقصد وارد کنید.
+4. اگر برای یک اثر نسخه‌ای مانند `loop_sound.mp4`، `EEVEE loop` یا `sliders` درج شده است، همان نسخه متناسب با نیازتان را انتخاب کنید.
+
+> فایل‌های MP4 خروجی رندر هستند؛ برای تغییر هندسه، متریال، دوربین یا حرکت، باید فایل پروژه Blender یا ساختار Node Tree را بررسی کنید.
+
+### ۲. باز کردن پروژه و بررسی انیمیشن در Blender
+
+1. پوشه روز موردنظر را از مخزن باز کنید.
+2. فایل `.blend` موجود را دانلود کنید (برای روزهای ۱ تا ۸).
+3. فایل را با Blender باز کنید.
+4. در محیط Blender، صحنه، Geometry Nodes، Shader Nodes، دوربین و تنظیمات انیمیشن را بررسی کنید.
+5. با حرکت در Timeline یا اجرای انیمیشن، رفتار صحنه را مشاهده کنید. برای تولید خروجی جدید، تنظیمات رندر و مسیر ذخیره‌سازی را در Blender تعیین کنید.
+
+برای روزهای ۹ به بعد، راهنمای موجود در مسیر `tutorial/README.md` را دنبال کنید. این آموزش‌ها ساختار نودها را مرحله‌به‌مرحله توضیح می‌دهند و تصاویر Node Tree نیز در پوشه همان روز قرار دارند.
+
+### ۳. بازسازی آثار روزهای ۱ تا ۸ با اسکریپت Python
+
+برای ساخت مجدد صحنه از کد:
+
+- Blender نسخه **5.2** و برای تولید ویدئو ابزار **FFmpeg** لازم است.
+- فایل `build.py` صحنه و اجزای آن را می‌سازد و فایل Blender را تولید می‌کند.
+- اسکریپت `lib/proc_blender.py` توابع کمکی مشترک برای ساخت Node Graph، چیدمان، ساعت حلقه‌ای و رندر را فراهم می‌کند.
+- اسکریپت `lib/render_frames.sh` فریم‌ها را رندر کرده و به MP4 تبدیل می‌کند.
+
+نمونه بازسازی اثر روز اول در محیط خط فرمان:
+
+</div>
+
+```sh
+cd 2026/day01-origami
+blender -b --factory-startup --python build.py
+../../lib/render_frames.sh origami.blend 30
+```
+
+<div dir="rtl" align="right">
+
+دستور نخست فایل `origami.blend` را ایجاد می‌کند. دستور دوم فریم‌های انیمیشن را رندر و با FFmpeg به ویدئو تبدیل می‌کند.
+
+## ساختار هر پوشه روزانه
+
+| فایل یا پوشه | کاربرد |
+|---|---|
+| `build.py` | ساخت صحنه، Node Treeها، متریال‌ها، نورها، دوربین و تنظیمات رندر (روزهای ۱ تا ۸) |
+| `*.blend` | فایل پروژه قابل بازشدن در Blender |
+| `loop.mp4` | ویدئوی رندرشده؛ در موارد مربوط، نسخه صوت‌دار نیز ارائه می‌شود |
+| `_still_*.png` | تصاویر ثابت با کیفیت کامل |
+| `nodes*.png` یا `nodes/` | تصاویر ساختار Node Tree |
+| `nodes_layout.json` | اطلاعات چیدمان نودها |
+| `post.md` | ایده، گزارش ساخت، توضیحات و متن‌های همراه اثر |
+| `tutorial/` | آموزش گام‌به‌گام ساخت نودها، در روزهایی که موجود است |
+| `sliders/` | ویدئوی نمایش تغییر پارامترهای Modifier، در موارد موجود |
+| `color/`, `eevee/`, `clay/` | خروجی‌ها و نسخه‌های رندر با موتور یا ظاهر متفاوت، در موارد موجود |
+
+## نکات مهم
+
+- همه آثار الزاماً Loop نیستند؛ برخی آثار به‌صورت یک رویداد یا حرکت یک‌باره (One-shot) طراحی شده‌اند.
+- وجود فایل پروژه `.blend` و اسکریپت بازسازی برای روزهای ۱ تا ۸ در توضیحات مخزن تصریح شده است؛ برای روزهای بعدی، آموزش Node-by-node و خروجی‌های رندر مبنای بررسی هستند.
+- برای استفاده از فایل‌های پروژه، نسخه Blender ذکرشده در مستندات همان اثر را در نظر بگیرید؛ پروژه از Blender 5.2 آغاز شده و از روز ۱۷ به بعد در توضیحات از Blender 5.3 نام برده شده است.
+
+## منبع اصلی و انتساب
+
+این مخزن بر پایه پروژه اصلی زیر ارائه شده است:
+
+**مخزن اصلی:** [yapitw/nodevember](https://github.com/yapitw/nodevember)
+
+برای مشاهده تاریخچه اصلی پروژه، توضیحات کامل آثار و فایل‌های مرجع، به مخزن نویسنده اصلی مراجعه کنید. فایل `LICENSE` موجود در این مخزن نیز باید پیش از هرگونه بازنشر یا استفاده مجدد از آثار و فایل‌ها بررسی شود.
+
+## تصاویر و دیاگرام‌های راهنما
+
+تصاویر ثابت، پیش‌نمایش‌های رندر و تصاویر ساختار Node Tree در پوشه روز مربوطه قرار دارند. برای آموزش‌های تفصیلی، فایل `tutorial/README.md` هر روز را مشاهده کنید.
+
+</div>
+
+---
+
+
+---
+
+<div align="left">
+
+# Original project documentation (English)
 
 ## 2026
 
@@ -209,3 +310,26 @@ retries if Blender crashes, then encodes the MP4.
 All rights reserved. This is a private project, shared for learning and study only. You may view, download and run
 the pieces to learn how they are made, but not redistribute them, use them commercially, present them as your own or
 use them to train models. See [LICENSE](LICENSE).
+
+## Source and attribution
+
+This repository is based on the original project by **yapitw**:
+
+- Original repository: https://github.com/yapitw/nodevember
+
+Please consult the original repository and the `LICENSE` file in this repository for the upstream project history and applicable usage terms.
+
+## Prepared and maintained by
+
+**معمار الکترونیک صنعت / MEMAR ELECTRONIC SANAT (MES)**  
+*همراه شما در مسیر طراحی و ساخت مدارهای مطمئن*
+
+- GitHub: https://github.com/MEMAR-ELECTRONIC-SANAT
+- Telegram: https://t.me/Memar_Electronic
+- Instagram: https://www.instagram.com/Memar.Electronic
+
+</div>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/Altium-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="180" alt="MES Animated Logo">
+</p>
