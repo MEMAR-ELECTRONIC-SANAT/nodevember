@@ -108,6 +108,14 @@ blender -b --factory-startup --python build.py
 
 # Original project documentation (English)
 
+# Nodevember 2026
+
+My entries for [Nodevember](https://nodevember.com), the November challenge for node-based art: one prompt a day.
+
+Every piece is procedural, built with Blender Geometry Nodes and shader nodes, without image textures or hand modelling. The repository contains finished renders and, depending on the day, Blender project files, Python build scripts, node-by-node tutorials, node screenshots and still images.
+
+Days 1–8 include the `.blend` project and the Python `build.py` script used to generate it. From Day 9 onward, each day folder provides a node-by-node tutorial and finished renders. The project starts with Blender 5.2 and its notes specify Blender 5.3 from Day 17.
+
 ## 2026
 
 | Day | Prompt | Piece | |
