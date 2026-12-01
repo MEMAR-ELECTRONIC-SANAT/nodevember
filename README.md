@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/Altium-Library/main/Images/GitHub-Assets/MES-Divider.svg" alt="MES Divider">
+  <img src="Images/GitHub-Assets/MES-Divider.svg" alt="MES Divider">
 </p>
 
 <div dir="rtl" align="right">
@@ -7,11 +7,17 @@
 # مجموعه آثار Nodevember 2026
 ### هنر رویه‌ای با Geometry Nodes در Blender
 
+<p align="center"><img src="Images/GitHub-Assets/MES-Hero-Banner.svg" width="100%" alt="MEMAR ELECTRONIC SANAT — MES"></p>
+
 این مخزن مجموعه‌ای از آثار روزانه چالش **[Nodevember](https://nodevember.com)** است؛ رویدادی برای خلق آثار هنری با سیستم‌های مبتنی بر Node که در آن برای هر روز ماه نوامبر یک موضوع (Prompt) ارائه می‌شود.
 
 آثار این مجموعه به‌صورت رویه‌ای (Procedural) و با استفاده از **Blender Geometry Nodes** و Shader Nodes ساخته شده‌اند. در ساخت آن‌ها از Image Texture و مدل‌سازی دستی استفاده نشده است؛ هندسه، متریال و حرکت با شبکه‌های نودی تولید می‌شوند.
 
+<p align="center"><img src="Images/GitHub-Assets/MES-Project-Card.svg" width="100%" alt="معرفی مجموعه آثار رویه‌ای Nodevember 2026"></p>
+
 ## محتوای مخزن
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Section-Header.svg" width="100%" alt="محتوای مجموعه Nodevember 2026"></p>
 
 هر روز شامل یک ایده و اثر سه‌بعدی مستقل است. در نسخه فعلی، آثار روزهای ۱ تا ۲۷ سال ۲۰۲۶ در فهرست پایین‌تر معرفی شده‌اند. برای هر روز، بسته به نوع اثر، فایل پروژه، ویدئوی خروجی، تصاویر ثابت و آموزش ساخت در دسترس است.
 
@@ -80,6 +86,8 @@ blender -b --factory-startup --python build.py
 | `color/`, `eevee/`, `clay/` | خروجی‌ها و نسخه‌های رندر با موتور یا ظاهر متفاوت، در موارد موجود |
 
 ## نکات مهم
+
+<p align="center"><img src="Images/GitHub-Assets/MES-Status-Strip.svg" width="100%" alt="وضعیت و منابع پروژه Nodevember 2026"></p>
 
 - همه آثار الزاماً Loop نیستند؛ برخی آثار به‌صورت یک رویداد یا حرکت یک‌باره (One-shot) طراحی شده‌اند.
 - وجود فایل پروژه `.blend` و اسکریپت بازسازی برای روزهای ۱ تا ۸ در توضیحات مخزن تصریح شده است؛ برای روزهای بعدی، آموزش Node-by-node و خروجی‌های رندر مبنای بررسی هستند.
@@ -336,8 +344,10 @@ Please consult the original repository and the `LICENSE` file in this repository
 - Telegram: https://t.me/Memar_Electronic
 - Instagram: https://www.instagram.com/Memar.Electronic
 
+<p align="center"><img src="Images/GitHub-Assets/MES-Thank-You-Footer.svg" width="100%" alt="Thank you for visiting MES"></p>
+
 </div>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MEMAR-ELECTRONIC-SANAT/Altium-Library/main/Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="180" alt="MES Animated Logo">
+  <img src="Images/GitHub-Assets/MES_Animated_Logo_640x480.svg" width="180" alt="MES Animated Logo">
 </p>
